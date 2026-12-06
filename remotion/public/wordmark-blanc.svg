@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 198" role="img" aria-labelledby="title">
+<title id="title">Xipirons, Internet à la sauce basque</title>
+<g fill="none" stroke="currentColor" color="#fff">
+<clipPath id="clip-xipi"><rect x="0" y="18" width="176" height="62.5"/></clipPath>
+<g id="xipi" clip-path="url(#clip-xipi)" stroke-linecap="butt" stroke-linejoin="round">
+<path id="x-1" d="M10.5 14.7 L54 83.3" stroke-width="11.6"/>
+<path id="x-2" d="M54 14.7 L11 83.3" stroke-width="11.6"/>
+<path id="i-1" d="M72.8 18 V80.5" stroke-width="13"/>
+<path id="p-fut" d="M98.8 18 V80.5" stroke-width="13"/>
+<path id="p-panse" d="M92.3 24 H113 A15.7 15 0 0 1 113 54 H92.3" stroke-width="12.2"/>
+<path id="i-2" d="M151.5 18 V80.5" stroke-width="13"/>
+</g>
+<g id="filet" stroke-linecap="butt" stroke-linejoin="round">
+<path id="filet" d="M6 92.5 H228" stroke-width="9.6"/>
+</g>
+<clipPath id="clip-rons"><rect x="0" y="104" width="232" height="63"/></clipPath>
+<g id="rons" clip-path="url(#clip-rons)" stroke-linecap="butt" stroke-linejoin="round">
+<path id="r-fut" d="M11.5 104 V167" stroke-width="13"/>
+<path id="r-panse" d="M5 110 H28 A14.8 14.6 0 0 1 28 139.2 H5" stroke-width="12.2"/>
+<path id="r-jambe" d="M32.4 136.5 L46 170" stroke-width="13.5"/>
+<path id="o" d="M85.5 110.8 A21.6 24.7 0 1 0 85.5 160.2 A21.6 24.7 0 1 0 85.5 110.8" stroke-width="13.4"/>
+<path id="n-1" d="M129.2 104 V167" stroke-width="12.4"/>
+<path id="n-2" d="M130 101 L165.4 170" stroke-width="12.6"/>
+<path id="n-3" d="M166.6 104 V167" stroke-width="13"/>
+<path id="s" d="M220.5 119 C217.5 112.5 211.5 110.3 204 110.3 C195 110.3 189.6 115.2 189.6 121.8 C189.6 130 197 132.6 204.5 135.4 C213.5 138.6 220.7 141.8 220.7 149.8 C220.7 156.8 213.8 160.8 204 160.8 C195.5 160.8 189.8 157 186.6 149.5" stroke-width="12.6"/>
+</g>
+<g id="calamar">
+<path id="corps" d="M200 0 C187.5 0 179.5 11 179.2 28 C179 42 181.5 52 184.5 60.5 C186 64 214 64 215.5 60.5 C218.5 52 221 42 220.8 28 C220.5 11 212.5 0 200 0 Z M189.8 47.8 C192 47.8 193.2 50.5 193.2 53.6 C193.2 56.8 192 59.4 189.8 59.4 C187.6 59.4 186.6 56.8 186.6 53.6 C186.6 50.5 187.6 47.8 189.8 47.8 Z M210.2 47.8 C212.4 47.8 213.4 50.5 213.4 53.6 C213.4 56.8 212.4 59.4 210.2 59.4 C208 59.4 206.8 56.8 206.8 53.6 C206.8 50.5 208 47.8 210.2 47.8 Z" fill="currentColor" stroke="none" fill-rule="evenodd"/>
+<g id="tentacules" stroke-linecap="round">
+<path id="tentacule-1" d="M199 64.5 C191 67.5 181 67 177 60.8" stroke-width="6.4"/>
+<path id="tentacule-2" d="M201 64.5 C209 67.5 219 67 223 60.8" stroke-width="6.4"/>
+<path id="tentacule-3" d="M199 71.3 C193 72.8 185 72.8 180.5 71.5" stroke-width="5.4"/>
+<path id="tentacule-4" d="M201 71.3 C207 72.8 215 72.8 219.5 71.5" stroke-width="5.4"/>
+<path id="tentacule-5" d="M199.2 74 C197 77.5 192.5 76.8 189.2 80" stroke-width="5.2"/>
+<path id="tentacule-6" d="M200.8 74 C203 77.5 207.5 76.8 210.8 80" stroke-width="5.2"/>
+</g></g>
+<g id="baseline" stroke-linecap="round" stroke-linejoin="round">
+<path id="b-01" d="M9.00 178.4 V191.8" stroke-width="2.5"/>
+<path id="b-02" d="M14.25 191.8 V178.4 L19.75 191.8 V178.4" stroke-width="2.5"/>
+<path id="b-03" d="M23.25 178.4 H28.75 M26.00 178.4 V191.8" stroke-width="2.5"/>
+<path id="b-04" d="M37.75 178.4 H33.25 V191.8 H37.75 M33.25 185.10 H36.75" stroke-width="2.5"/>
+<path id="b-05" d="M42.25 191.8 V178.4 H44.75 A3 3.3 0 0 1 44.75 185.70 H42.25 M44.55 185.70 L47.75 191.8" stroke-width="2.5"/>
+<path id="b-06" d="M52.25 191.8 V178.4 L57.75 191.8 V178.4" stroke-width="2.5"/>
+<path id="b-07" d="M66.75 178.4 H62.25 V191.8 H66.75 M62.25 185.10 H65.75" stroke-width="2.5"/>
+<path id="b-08" d="M71.25 178.4 H75.75 M73.50 178.4 V191.8" stroke-width="2.5"/>
+<path id="b-09" d="M84.25 191.8 L87.00 178.4 L89.75 191.8 M85.85 187.50 H88.15 M86.25 174.3 L88.45 176.3" stroke-width="2.5"/>
+<path id="b-10" d="M98.25 178.4 V191.8 H102.75" stroke-width="2.5"/>
+<path id="b-11" d="M106.25 191.8 L109.50 178.4 L112.75 191.8 M107.85 187.50 H111.15" stroke-width="2.5"/>
+<path id="b-12" d="M125.75 180.40 C124.75 178.4 124.50 178.4 123.50 178.4 C122.25 178.4 121.25 179.90 121.25 181.60 C121.25 184.10 125.75 185.10 125.75 188.40 C125.75 190.60 124.25 191.8 123.50 191.8 C122.75 191.8 121.25 190.80 121.25 189.30" stroke-width="2.5"/>
+<path id="b-13" d="M130.25 191.8 L133.00 178.4 L135.75 191.8 M131.85 187.50 H134.15" stroke-width="2.5"/>
+<path id="b-14" d="M140.25 178.4 V188.80 Q140.25 191.8 143.00 191.8 Q145.75 191.8 145.75 188.80 V178.4" stroke-width="2.5"/>
+<path id="b-15" d="M154.75 180.80 Q154.15 178.4 152.50 178.4 Q150.25 178.4 150.25 182.40 V187.80 Q150.25 191.8 152.50 191.8 Q154.15 191.8 154.75 189.40" stroke-width="2.5"/>
+<path id="b-16" d="M163.75 178.4 H159.25 V191.8 H163.75 M159.25 185.10 H162.75" stroke-width="2.5"/>
+<path id="b-17" d="M173.25 178.4 H176.10 Q177.25 178.4 177.25 181.50 Q177.25 184.70 176.10 184.70 H173.25 M176.10 184.70 Q177.75 184.70 177.75 188.00 Q177.75 191.8 176.10 191.8 H173.25 V178.4" stroke-width="2.5"/>
+<path id="b-18" d="M182.25 191.8 L185.50 178.4 L188.75 191.8 M183.85 187.50 H187.15" stroke-width="2.5"/>
+<path id="b-19" d="M197.75 180.40 C196.75 178.4 196.00 178.4 195.00 178.4 C193.25 178.4 192.25 179.90 192.25 181.60 C192.25 184.10 197.75 185.10 197.75 188.40 C197.75 190.60 196.25 191.8 195.00 191.8 C193.75 191.8 192.25 190.80 192.25 189.30" stroke-width="2.5"/>
+<path id="b-20" d="M205.00 178.4 A2.75 6.70 0 1 0 205.00 191.8 A2.75 6.70 0 1 0 205.00 178.4 M206.20 189.20 L208.15 194.00" stroke-width="2.5"/>
+<path id="b-21" d="M211.25 178.4 V188.80 Q211.25 191.8 214.00 191.8 Q216.75 191.8 216.75 188.80 V178.4" stroke-width="2.5"/>
+<path id="b-22" d="M226.75 178.4 H221.25 V191.8 H226.75 M221.25 185.10 H225.75" stroke-width="2.5"/>
+</g>
+</g></svg>

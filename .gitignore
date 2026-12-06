@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env*
+__pycache__/
+.DS_Store
+*.log
+vendor/
+blender.log
+render/
+out/
+*.blend1
+.playwright-mcp/
+*.blend1

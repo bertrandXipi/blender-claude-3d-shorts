@@ -1,0 +1,90 @@
+{
+  "nom": "Maison de thé — boîtes en métal, lumière froide, 10 s",
+  "duree": 10,
+  "lumiere": "froide",
+  "musique": {
+    "tonalite": 2,
+    "tempo": 108
+  },
+  "produit": {
+    "forme": "boite",
+    "matiere": "metal",
+    "couleurs": [
+      "#1f6f5c",
+      "#c4473a",
+      "#2c3e73",
+      "#d9a441",
+      "#6b3e75",
+      "#3f7f9e",
+      "#9a2f4f",
+      "#5a7d2a"
+    ],
+    "fiches": [
+      [
+        "Thé vert sencha",
+        "12,00"
+      ],
+      [
+        "Earl Grey fleurs bleues",
+        "9,80"
+      ],
+      [
+        "Rooibos vanille",
+        "8,50"
+      ],
+      [
+        "Oolong Formose",
+        "15,90"
+      ],
+      [
+        "Darjeeling 1re récolte",
+        "18,50"
+      ],
+      [
+        "Thé noir fumé",
+        "10,90"
+      ],
+      [
+        "Infusion verveine",
+        "7,90"
+      ],
+      [
+        "Matcha cérémonie",
+        "24,00"
+      ],
+      [
+        "Chaï épicé",
+        "9,50"
+      ],
+      [
+        "Thé blanc pivoine",
+        "16,00"
+      ],
+      [
+        "Genmaicha",
+        "11,50"
+      ],
+      [
+        "Infusion menthe",
+        "6,90"
+      ]
+    ],
+    "cadeau": [
+      "Matcha cérémonie",
+      "24,00"
+    ]
+  },
+  "decor": {
+    "enseigne": "MAISON DE THÉ",
+    "mur": "#e3eef0"
+  },
+  "textes": {
+    "accroche": "Votre maison de thé, vue par une IA",
+    "signature": "Bertrand · Xipirons",
+    "compteur": "Thés lisibles",
+    "trouve": "✓ Thé trouvé",
+    "titre": "Vos thés sont-ils lisibles par",
+    "titre_accent": "l’IA ?",
+    "site": "xipirons.com"
+  }
+}

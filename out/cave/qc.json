@@ -1,0 +1,137 @@
+{
+ "film": "cave",
+ "duree_attendue": 14,
+ "fichiers": {
+  "cave-16x9.mp4": {
+   "ok": true,
+   "controles": {
+    "duree": true,
+    "resolution": true,
+    "audio": true,
+    "poids": true,
+    "plans_non_vides": true
+   },
+   "duree": 14.0,
+   "resolution": "1920x1080",
+   "codec": "h264",
+   "audio": "aac 48000 Hz",
+   "poids_mo": 5.3,
+   "images": [
+    {
+     "plan": 1,
+     "t": 0.87,
+     "fichier": "images/16x9-plan1.jpg",
+     "luminance": 156.9,
+     "ecart_type": 64.7,
+     "ok": true
+    },
+    {
+     "plan": 2,
+     "t": 3.2,
+     "fichier": "images/16x9-plan2.jpg",
+     "luminance": 175.1,
+     "ecart_type": 51.6,
+     "ok": true
+    },
+    {
+     "plan": 3,
+     "t": 5.53,
+     "fichier": "images/16x9-plan3.jpg",
+     "luminance": 177.5,
+     "ecart_type": 60.0,
+     "ok": true
+    },
+    {
+     "plan": 4,
+     "t": 8.13,
+     "fichier": "images/16x9-plan4.jpg",
+     "luminance": 165.0,
+     "ecart_type": 59.6,
+     "ok": true
+    },
+    {
+     "plan": 5,
+     "t": 10.77,
+     "fichier": "images/16x9-plan5.jpg",
+     "luminance": 187.0,
+     "ecart_type": 40.4,
+     "ok": true
+    },
+    {
+     "plan": 6,
+     "t": 12.8,
+     "fichier": "images/16x9-plan6.jpg",
+     "luminance": 178.5,
+     "ecart_type": 71.4,
+     "ok": true
+    }
+   ]
+  },
+  "cave-9x16.mp4": {
+   "ok": true,
+   "controles": {
+    "duree": true,
+    "resolution": true,
+    "audio": true,
+    "poids": true,
+    "plans_non_vides": true
+   },
+   "duree": 14.0,
+   "resolution": "1080x1920",
+   "codec": "h264",
+   "audio": "aac 48000 Hz",
+   "poids_mo": 5.37,
+   "images": [
+    {
+     "plan": 1,
+     "t": 0.87,
+     "fichier": "images/9x16-plan1.jpg",
+     "luminance": 164.0,
+     "ecart_type": 60.8,
+     "ok": true
+    },
+    {
+     "plan": 2,
+     "t": 3.2,
+     "fichier": "images/9x16-plan2.jpg",
+     "luminance": 175.8,
+     "ecart_type": 44.1,
+     "ok": true
+    },
+    {
+     "plan": 3,
+     "t": 5.53,
+     "fichier": "images/9x16-plan3.jpg",
+     "luminance": 154.9,
+     "ecart_type": 76.3,
+     "ok": true
+    },
+    {
+     "plan": 4,
+     "t": 8.13,
+     "fichier": "images/9x16-plan4.jpg",
+     "luminance": 165.1,
+     "ecart_type": 58.6,
+     "ok": true
+    },
+    {
+     "plan": 5,
+     "t": 10.77,
+     "fichier": "images/9x16-plan5.jpg",
+     "luminance": 188.1,
+     "ecart_type": 35.6,
+     "ok": true
+    },
+    {
+     "plan": 6,
+     "t": 12.8,
+     "fichier": "images/9x16-plan6.jpg",
+     "luminance": 161.3,
+     "ecart_type": 83.9,
+     "ok": true
+    }
+   ]
+  }
+ },
+ "ok": true
+}

@@ -1,0 +1,90 @@
+{
+  "nom": "Chocolaterie — pots en céramique",
+  "duree": 12,
+  "lumiere": "chaude",
+  "musique": {
+    "tonalite": -5,
+    "tempo": 100
+  },
+  "produit": {
+    "forme": "bocal",
+    "matiere": "ceramique",
+    "couleurs": [
+      "#3b2216",
+      "#5a3420",
+      "#7a4a2a",
+      "#c58b4f",
+      "#e8d3b5",
+      "#2a170f",
+      "#9c2f3a",
+      "#d4a64a"
+    ],
+    "fiches": [
+      [
+        "Pâte à tartiner noisette",
+        "11,90"
+      ],
+      [
+        "Ganache 70 %",
+        "9,50"
+      ],
+      [
+        "Pralinés amandes",
+        "14,00"
+      ],
+      [
+        "Caramel au beurre salé",
+        "8,90"
+      ],
+      [
+        "Chocolat blanc vanille",
+        "10,50"
+      ],
+      [
+        "Cacao pur 100 %",
+        "12,90"
+      ],
+      [
+        "Orangettes",
+        "13,50"
+      ],
+      [
+        "Gianduja",
+        "11,00"
+      ],
+      [
+        "Copeaux au lait",
+        "7,90"
+      ],
+      [
+        "Mendiants",
+        "12,50"
+      ],
+      [
+        "Truffes nature",
+        "15,90"
+      ],
+      [
+        "Chocolat chaud épicé",
+        "9,90"
+      ]
+    ],
+    "cadeau": [
+      "Truffes nature",
+      "15,90"
+    ]
+  },
+  "decor": {
+    "enseigne": "CHOCOLATERIE",
+    "mur": "#efe6dc"
+  },
+  "textes": {
+    "accroche": "Votre chocolaterie, vue par une IA",
+    "signature": "Bertrand · Xipirons",
+    "compteur": "Lisibles par l’IA",
+    "trouve": "✓ Produit trouvé",
+    "titre": "Vos chocolats sont-ils lisibles par",
+    "titre_accent": "l’IA ?",
+    "site": "xipirons.com"
+  }
+}

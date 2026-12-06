@@ -1,0 +1,90 @@
+{
+  "nom": "Épicerie fine — bocaux en verre",
+  "duree": 12,
+  "lumiere": "studio",
+  "musique": {
+    "tonalite": 0,
+    "tempo": 120
+  },
+  "produit": {
+    "forme": "bocal",
+    "matiere": "verre",
+    "couleurs": [
+      "#f2ae26",
+      "#b81f26",
+      "#738c33",
+      "#59331f",
+      "#f5e6c7",
+      "#d95933",
+      "#8c2659",
+      "#e6cc4d"
+    ],
+    "fiches": [
+      [
+        "Miel de montagne",
+        "9,50"
+      ],
+      [
+        "Confiture de cerise noire",
+        "7,90"
+      ],
+      [
+        "Tapenade verte",
+        "6,40"
+      ],
+      [
+        "Pâte à tartiner",
+        "8,90"
+      ],
+      [
+        "Crème d'Isigny",
+        "5,90"
+      ],
+      [
+        "Piperade basque",
+        "6,90"
+      ],
+      [
+        "Gelée de mûre",
+        "7,20"
+      ],
+      [
+        "Miel de châtaignier",
+        "10,50"
+      ],
+      [
+        "Confiture de figue",
+        "7,50"
+      ],
+      [
+        "Coulis de piment",
+        "6,20"
+      ],
+      [
+        "Olives d'Espelette",
+        "8,40"
+      ],
+      [
+        "Chocolat à tartiner",
+        "9,90"
+      ]
+    ],
+    "cadeau": [
+      "Miel de montagne",
+      "9,50"
+    ]
+  },
+  "decor": {
+    "enseigne": "ÉPICERIE FINE",
+    "mur": "#e8ebf2"
+  },
+  "textes": {
+    "accroche": "Votre boutique, vue par une IA",
+    "signature": "Bertrand · Xipirons",
+    "compteur": "Lisibles par l’IA",
+    "trouve": "✓ Produit trouvé",
+    "titre": "Votre boutique est-elle lisible par",
+    "titre_accent": "l’IA ?",
+    "site": "xipirons.com"
+  }
+}

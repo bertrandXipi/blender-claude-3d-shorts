@@ -1,0 +1,46 @@
+{
+ "scene": {
+  "secondes": 38,
+  "samples": 32
+ },
+ "audio": {
+  "secondes": 3,
+  "samples": 32
+ },
+ "rendu_v": {
+  "secondes": 2076,
+  "samples": 32
+ },
+ "hud_v": {
+  "secondes": 27,
+  "samples": 32
+ },
+ "surcouche_v": {
+  "secondes": 263,
+  "samples": 32
+ },
+ "export_v": {
+  "secondes": 44,
+  "samples": 32
+ },
+ "rendu_h": {
+  "secondes": 1488,
+  "samples": 32
+ },
+ "hud_h": {
+  "secondes": 15,
+  "samples": 32
+ },
+ "surcouche_h": {
+  "secondes": 267,
+  "samples": 32
+ },
+ "export_h": {
+  "secondes": 100,
+  "samples": 32
+ },
+ "qc": {
+  "secondes": 23,
+  "samples": 32
+ }
+}

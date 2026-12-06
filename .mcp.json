@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "uv",
+      "args": ["run", "--directory", "vendor/blender-mcp", "mcp-for-blender"],
+      "env": { "DISABLE_TELEMETRY": "true", "BLENDER_MCP_DISABLE_TELEMETRY": "true" }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "nom": "Cave à vins — bouteilles, lumière chaude, 14 s",
+  "duree": 14,
+  "lumiere": "chaude",
+  "musique": {
+    "tonalite": -3,
+    "tempo": 96
+  },
+  "produit": {
+    "forme": "bouteille",
+    "matiere": "verre",
+    "couleurs": [
+      "#2f4a22",
+      "#5c1420",
+      "#1f3326",
+      "#7a1c2b",
+      "#c9a14a",
+      "#3a2a1c",
+      "#4b0f1a",
+      "#d8c27a"
+    ],
+    "fiches": [
+      [
+        "Irouléguy rouge 2022",
+        "16,50"
+      ],
+      [
+        "Madiran 2020",
+        "14,90"
+      ],
+      [
+        "Jurançon sec",
+        "13,00"
+      ],
+      [
+        "Txakoli blanc",
+        "11,90"
+      ],
+      [
+        "Côtes de Gascogne",
+        "8,50"
+      ],
+      [
+        "Irouléguy rosé",
+        "12,50"
+      ],
+      [
+        "Jurançon moelleux",
+        "19,90"
+      ],
+      [
+        "Tursan rouge",
+        "10,90"
+      ],
+      [
+        "Pacherenc doux",
+        "17,50"
+      ],
+      [
+        "Béarn rosé",
+        "9,90"
+      ],
+      [
+        "Floc de Gascogne",
+        "18,00"
+      ],
+      [
+        "Cidre basque",
+        "6,90"
+      ]
+    ],
+    "cadeau": [
+      "Irouléguy rouge 2022",
+      "16,50"
+    ]
+  },
+  "decor": {
+    "enseigne": "CAVE À VINS",
+    "mur": "#efe4d8"
+  },
+  "textes": {
+    "accroche": "Votre cave, vue par une IA",
+    "signature": "Bertrand · Xipirons",
+    "compteur": "Bouteilles lisibles",
+    "trouve": "✓ Bouteille trouvée",
+    "titre": "Vos vins sont-ils lisibles par",
+    "titre_accent": "l’IA ?",
+    "site": "xipirons.com"
+  }
+}

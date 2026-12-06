@@ -1,0 +1,17 @@
+{
+  "name": "xipirons-anim-3d",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render:v": "remotion render Vertical ../out/xipirons-lisible-ia-9x16.mp4",
+    "render:h": "remotion render Horizontal ../out/xipirons-lisible-ia-16x9.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.539",
+    "@types/react": "^18.3.31",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.539",
+    "typescript": "^5.9.3"
+  }
+}
